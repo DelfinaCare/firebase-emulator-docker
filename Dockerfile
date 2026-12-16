@@ -6,7 +6,7 @@ FROM mikefarah/yq:4.54.3@sha256:7834187596ad56fd5a81436114e0b0b9dd54c91bb43946d1
 # or newer, which is trixie's default JRE (bookworm's is 17).
 # Both base images are pinned by tag and digest; dependabot updates the two
 # together (.github/dependabot.yml holds node back from new major versions).
-FROM node:24.23.0-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143
+FROM node:24.24.0-trixie-slim@sha256:dba4ec110a0d6a2f5c030319586a231e634325e344b80577e25f9cbf303aa6f7
 
 # Emulator binaries to download at build time, so startup does not need
 # network access. Any of: pubsub ui firestore database storage. Emulators not
